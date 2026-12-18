@@ -175,6 +175,7 @@
                 "pages": [
                   "index",
                   "guides/quickstart",
+                  "explainer",
                   "guides/migrating-from-v1",
                   "guides/sdks-and-tooling",
                   "guides/writing-an-adapter",
